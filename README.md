@@ -1,1 +1,1 @@
-# python-practice
+print("Hello GitHub")
